@@ -10,18 +10,18 @@
 #### Use cases
 - View section below [Use case diagram](#uml-use-case-diagram)
 #### scenarios
-- search the job list using keywords
-- apply a filter to the job list
-- login in to edit your personal data
-- submit your application to a job
-- revoke your application to a job
-***
-- login in to manage and edit your job offers
-- view a list of all applications to a job
-- create a new job offer
-- delete a job offer
+- employee
+    - search the job list using keywords
+    - apply a filter to the job list
+    - submit your application to a job
+- employer
+    - login in to manage and edit your job offers
+    - view a list of all applications to a job
+    - create a new job offer
+    - delete a job offer
 #### non-functional requirements
-tbd
+- use Angular and Express as our main technology
+- deploy to heroku
 #### job properties
 - slider for pensum
 - temprorary or unlimited contract
