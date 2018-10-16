@@ -8,6 +8,3 @@ Client wants:
 
 To-Do:
 * Like the use-case diagram but with more technical details like, what does it mean for us "submit application". What has to be programmed for that and in how.
-
-Until next week:
- * ??? 
