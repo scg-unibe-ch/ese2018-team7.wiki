@@ -1,0 +1,5 @@
+- cancel changes of job
+- contact info in multiple fields (mail, phone, address)
+- delete user alert dialog
+- connect company with user -> Field for subsection
+- suspend user and jobs ???
