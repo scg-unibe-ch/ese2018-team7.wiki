@@ -11,6 +11,8 @@ Fragen:
     - Farbpalette?
     - Mobile-Touch-Icon?
 - Name und Logo, des Portals?
+- Soll der User den Company-Name und das Logo ändern können (und muss das dann auch wieder approved werden)?
+- Kurzbeschreibung für Jobs mit Zeichenlimit (zusätzlich zu detaillierter Beschreibung)?
 
 - Was ist mit Heroku??
 
