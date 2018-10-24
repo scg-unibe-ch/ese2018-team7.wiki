@@ -1,3 +1,4 @@
+Fragen:
 - Sprache und Locale, Deutsch oder Englisch?
 - Multi-language support?
 - Cookie Zustimmung?
@@ -12,3 +13,7 @@
 - Name und Logo, des Portals?
 
 - Was ist mit Heroku??
+
+---
+Antworten:
+
