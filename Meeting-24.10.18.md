@@ -19,3 +19,10 @@ Fragen:
 ---
 Antworten:
 
+Deutsch
+Cookie-Consent
+Moderator, Administraor
+Suspended by moderator, inserate unsichtbar & inserate bleiben gespeichert & Meldung suspended
+logo und name können geändert werden aber akzeptiert
+kurzbeschreibung und bullet-point auf hauptseite
+logo der fachschaft
