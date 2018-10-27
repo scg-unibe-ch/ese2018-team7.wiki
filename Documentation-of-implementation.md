@@ -8,4 +8,15 @@ This is where important documentation in the process of the implementation is st
 * Changed "Access-Control-Allow-..." to work with Cookies 
 * Implemented User Control System
 * Connected Job to User
-
+* Refactored Skills in backend, s.t. they are now part of a Job and not a own Object
+* Implemented logic that an employer can change his Job posting and Job stays online with the old data while the changes aren't approved by a admin
+* Implemented Company -> Name and Logo -> same approved logic as with Jobs
+* Massively improved GUI
+* Implemented User can be suspended -> Jobs get invisible and user can't login -> user can be reactivated and Jobs get 
+visible again
+* Big Refactoring of the Backend
+    * Totally new routing mechanism
+    * Use of Express-Middleware
+    * Use Express CORS (Cross-Origin Resource Sharing)
+    * Database is now truly relational
+* Replaced own Modal with Angular Material Dialog
