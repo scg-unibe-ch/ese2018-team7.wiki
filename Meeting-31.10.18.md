@@ -3,3 +3,6 @@
  - MIB Logo higher quality ?
 
  - Heroku???
+
+---
+ - Fix all bugs...
