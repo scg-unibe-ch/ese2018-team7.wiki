@@ -51,6 +51,9 @@
 ### UML Use case diagram
 ![Use case diagram](https://github.com/scg-unibe-ch/ese2018-team7/blob/master/docs/use-case_v2.png)
 
+### User permissions
+![User permissions](https://github.com/scg-unibe-ch/ese2018-team7/blob/master/docs/user_permissions_v1.jpg)
+
 ## Milestone 1
 - Get to know and learn the technologies
 - CRUD (Create Read Update Delete) operations for job postings: your team must create the first feature for your project where job postings can be created, updated, viewed and deleted. Each job posting will have a job id, title, description, and necessary skills. Be innovative to add any extra properties to a job posting.
