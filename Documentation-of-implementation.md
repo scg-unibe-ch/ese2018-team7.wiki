@@ -20,3 +20,11 @@ visible again
     * Use Express CORS (Cross-Origin Resource Sharing)
     * Database is now truly relational
 * Replaced own Modal with Angular Material Dialog
+* Implemented Cookie-Consent -> user has to accept cookies before login
+* Global Error-Message handling
+* Implemented additional Job details like temporary/unlimited job, contact details, ...
+* Implemented validation logic to the jobs -> for example there has to be a valid phone number
+* Added Pagination and Sorting of Jobs
+* Implemented Badges o Menu to show the number of open jobs / user to approve
+* Implemented Markdown for the job description
+* Implemented Surprise feature
