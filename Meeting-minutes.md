@@ -81,7 +81,7 @@ No meeting.
 No meeting.
 
 ## 28.11.2018
-Usability testing session (see seperate notes).
+Usability testing session [(see seperate notes)](../usability-testing).
 
 ## 05.12.2018
 Milestone 3 (final delivery)
