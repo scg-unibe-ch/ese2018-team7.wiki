@@ -1,8 +1,0 @@
-- User groups
-    - employer
-    - moderator
-- Everything the employer changes has to be approved by a moderator not only the first version
-- Employer registration has to be approved by a moderator
-- Password forgotten -> has to be reset by moderator
-- Moderator has to have a view over all users -> button to reset password...
-- contact data for application -> nothing on this side -> field for contact/application address
