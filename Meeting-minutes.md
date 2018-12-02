@@ -1,0 +1,1 @@
+Notes that were taken during our weekly or biweekly meetings
