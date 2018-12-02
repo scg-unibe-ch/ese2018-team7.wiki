@@ -1,0 +1,1 @@
+Job portal by Team 7 is licensed under the [MIT license](ese2018-team7/LICENSE.md)
