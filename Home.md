@@ -5,7 +5,7 @@ In this wiki we store a lot of information, mainly about the process of developm
 For further technical documentation please refer to our main [README](https://github.com/scg-unibe-ch/ese2018-team7/), the [frontend README](https://github.com/scg-unibe-ch/ese2018-team7/blob/master/frontend) and the [backend README](https://github.com/scg-unibe-ch/ese2018-team7/blob/master/backend).
 
 ## Index
-* [Requirements](/Requirements)
+* [Requirements](./requirements)
 * [Meeting minutes](/meeting-minutes)
 * [Implementation milestones](/implementation-milestones)
 * [Usability testing](/usability-testing)
