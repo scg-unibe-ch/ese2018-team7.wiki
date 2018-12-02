@@ -1,0 +1,1 @@
+The usability testing session took place on 28th November 2018.
