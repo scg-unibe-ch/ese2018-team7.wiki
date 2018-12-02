@@ -55,3 +55,15 @@ Registierte Benutzer können sich über den `Login` Button auf der Hauptseite ob
 Wenn der Benutzer eingeloggt ist, wird im Menü zuoberst eine Willkommensnachricht als Bestätigung angezeigt. Der Login Button verwandelt sich in einen `Logout` Button, worüber man sich wieder abmelden kann.
 
 ![screenshot5](https://github.com/scg-unibe-ch/ese2018-team7/blob/master/docs/screenshots/login.png)
+
+## Stelleninserate erstellen, bearbeiten, akzeptieren und löschen
+### Neues Stelleninserat erstellen (Unternehmen)
+Über den Menüpunkt `Jobs verwalten` kann ein Unternehmen ein neues Stelleninserat erstellen. Dazu muss im vorgesehen Feld der Titel des Stelleninserates eingegeben und auf den Button `Job erstellen` geklickt werden.
+
+![screenshot6](https://github.com/scg-unibe-ch/ese2018-team7/blob/master/docs/screenshots/jobsEdit_empty.png)
+
+### Stelleninserate bearbeiten (Unternehen, Moderatoren, Administratoren)
+Unter dem Menüpunkt `Jobs verwalten` wird eine Übersicht über alle Jobs angezeigt, welche der eingeloggte Benutzer bearbeiten kann.
+
+![screenshot7](https://github.com/scg-unibe-ch/ese2018-team7/blob/master/docs/screenshots/jobsEdit.png)
+
