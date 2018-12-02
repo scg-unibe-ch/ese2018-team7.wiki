@@ -73,3 +73,15 @@ Antworten:
 ### Special notes on Milestone 3
 ### Varia
 - Heroku?
+
+## 14.11.2018
+No meeting.
+
+## 21.11.2018
+No meeting.
+
+## 28.11.2018
+Usability testing session (see seperate notes).
+
+## 05.12.2018
+Milestone 3 (final delivery)
