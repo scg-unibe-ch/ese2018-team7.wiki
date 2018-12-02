@@ -1,0 +1,1 @@
+This user guide describes the most important features to frontend users of of our job portal.
