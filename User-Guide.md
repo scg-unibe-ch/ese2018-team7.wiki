@@ -66,7 +66,7 @@ Wenn der Benutzer eingeloggt ist, wird im Menü zuoberst eine Willkommensnachric
 
 ![screenshot6](https://github.com/scg-unibe-ch/ese2018-team7/blob/master/docs/screenshots/jobsEdit_empty.png)
 
-### Stelleninserate bearbeiten, zurücksetzen und löschen (Unternehen, Moderatoren, Administratoren)
+### Stelleninserate bearbeiten, zurücksetzen und löschen (Unternehmen, Moderatoren, Administratoren)
 Unter dem Menüpunkt `Jobs verwalten` wird eine Übersicht über alle Jobs angezeigt, welche der eingeloggte Benutzer bearbeiten kann. Inserate mit ungeprüften Änderungen sind ebenso markiert wie Inserate, welche noch gar nicht geprüft und freigeschaltet sind.
 
 ![screenshot7](https://github.com/scg-unibe-ch/ese2018-team7/blob/master/docs/screenshots/jobsEdit.png)
