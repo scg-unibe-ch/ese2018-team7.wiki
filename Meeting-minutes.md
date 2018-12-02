@@ -1,4 +1,4 @@
-Notes that were taken during our weekly or biweekly meetings
+Notes that were taken during our weekly or biweekly meetings with the customer.
 
 ## 03.10.2018
 Client wants:
