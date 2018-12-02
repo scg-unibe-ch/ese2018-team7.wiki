@@ -68,3 +68,5 @@ Once you are done with these requirements, we expect to see as deliverables a gi
 - Every job posting has to be approved by an admin
 
 ## Milestone 3
+- Search and filter the job postings
+- A surprise feature to be implemented by students- implement anything that you think is cool and helpful for the app, surprise the assistants and the jury
