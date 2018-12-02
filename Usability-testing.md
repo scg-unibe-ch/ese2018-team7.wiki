@@ -4,6 +4,8 @@ The participant was required to perform scripted actions on the application and 
 
 The [script](https://github.com/scg-unibe-ch/ese2018-team7/blob/master/docs/usability_script.pdf) for the participant can be found in the docs folder and it is in german.
 
+As a result to the usability testing, multiple adjustments were made to frontend in order to enhance the user experience, namely the visibility of the buttons was increased and further explanations were inserted.
+
 ## Survey results
 
 ### AttrakDiff
