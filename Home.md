@@ -6,10 +6,10 @@ For further technical documentation please refer to our main [README](https://gi
 
 ## Index
 * [Requirements](./requirements)
-* [Meeting minutes](/meeting-minutes)
-* [Implementation milestones](/implementation-milestones)
-* [Usability testing](/usability-testing)
-* [User guide](../user-guide)
+* [Meeting minutes](./meeting-minutes)
+* [Implementation milestones](./implementation-milestones)
+* [Usability testing](./usability-testing)
+* [User guide](./user-guide)
 * Main [README.md](https://github.com/scg-unibe-ch/ese2018-team7/blob/master/README.md)
 * Frontend [README.md](https://github.com/scg-unibe-ch/ese2018-team7/blob/master/frontend/README.md)
 * Backend [README.md](https://github.com/scg-unibe-ch/ese2018-team7/blob/master/backend/README.md)
