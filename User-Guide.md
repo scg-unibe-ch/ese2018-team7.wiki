@@ -97,6 +97,8 @@ In diesem oberen Teil der Benutzerverwaltung sind alle aktuell registrierten Ben
 In der Detailansicht eines Benutzers ist der Benutzername, der Typ, verschiedene Buttons mit Aktionen, ein Feld um das Passwort zurückzusetzen und bei Unternehmen die Unternehmensdaten (Unternehmensname, Email und Logo) sichtbar.
 Durch Klicken auf die entsprechenden Buttons `Benutzer freischalten`, `Änderungen akzeptieren`, `Benutzer sperren` und `Benutzer löschen` können die jeweiligen Aktionen (evtl. nach Bestätigung im Popup-Fenster) ausgeführt werden.
 
+**Wichtig:** Benutzer können nur gelöscht werden, wenn Sie keine Stelleninserate mehr haben!
+
 ![screenshot12](https://github.com/scg-unibe-ch/ese2018-team7/blob/master/docs/screenshots/userEdit.png)
 
 ### Neue Administratoren und Moderatoren erstellen (Administratoren)
