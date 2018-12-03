@@ -36,7 +36,9 @@
 
 ### Week 11-12 (28.11.2018-12.12.2018)
 #### Challenges
-
+* Get Protractor running for e2e testing
+* Don't work too much 😓 😅  
 #### Risks
-
+* At some point (before the deadline) you need to make a cut, and stop adding new feature in order to have enough time for bug fixing.
 #### Learning outcomes
+* Start early enough with fixing your final bugs and implemnting changes, which resulted from the usability testing session.
