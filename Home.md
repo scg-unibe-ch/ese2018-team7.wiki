@@ -8,6 +8,7 @@ For further technical documentation please refer to our main [README](https://gi
 * [Requirements](./requirements)
 * [Meeting minutes](./meeting-minutes)
 * [Implementation milestones](./implementation-milestones)
+* [Biweekly report](./biweekly-report)
 * [Usability testing](./usability-testing)
 * [User guide](./user-guide)
 * Main [README.md](https://github.com/scg-unibe-ch/ese2018-team7/blob/master/README.md)
