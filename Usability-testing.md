@@ -18,7 +18,7 @@ As a result to the usability testing, multiple adjustments were made to frontend
 |  voraussagbar |   |   | x |   |   |   |   | unberechenbar |
 |  minderwertig |   |   |   |   |   |   | x |    wertvoll   |
 |  phantasielos |   |   |   |   |   | x |   |    kreativ    |
-|      gut      |   |   |   |   |   | x |   |    schlecht   |
+|      gut      |   | x |   |   |   |   |   |    schlecht   |
 |   verwirrend  |   |   |   |   | x |   |   | übersichtlich |
 |      lahm     |   |   |   | x |   |   |   |    fesselnd   |
 
