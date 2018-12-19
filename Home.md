@@ -18,4 +18,4 @@ On Heroku you can find the [frontend documentation](https://ese2018-team7.heroku
 * Frontend [README.md](https://github.com/scg-unibe-ch/ese2018-team7/blob/master/frontend/README.md)
 * Backend [README.md](https://github.com/scg-unibe-ch/ese2018-team7/blob/master/backend/README.md)
 * [Git milestones](https://github.com/scg-unibe-ch/ese2018-team7/releases)
-* Final presentation
+* [Final presentation](https://github.com/scg-unibe-ch/ese2018-team7/blob/master/docs/presentation.pdf)
